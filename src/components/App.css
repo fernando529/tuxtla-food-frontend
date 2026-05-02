@@ -1,0 +1,82 @@
+/* Layout y Colores */
+:root {
+  --orange: #ff9f1c;
+  --bg: #f8f9fa;
+  --white: #ffffff;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr 320px;
+  height: 100vh;
+  background: var(--bg);
+}
+
+/* Pantalla de Auth */
+.auth-hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff6b6b, #ff9f1c);
+}
+
+.auth-card {
+  background: var(--white);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: center;
+}
+
+.brand-orange { color: var(--orange); margin-bottom: 20px; }
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+
+.btn-main {
+  background: var(--orange);
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Dashboard */
+.sidebar { background: white; padding: 30px; }
+.nav-item.active { color: var(--orange); font-weight: bold; }
+
+.feed { padding: 30px; overflow-y: auto; }
+.cat-pill {
+  background: white; padding: 15px 25px; border-radius: 15px;
+  cursor: pointer; display: flex; align-items: center; gap: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+.cat-pill.active { border: 2px solid var(--orange); }
+
+.product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
+.product-card {
+  background: white; padding: 15px; border-radius: 20px;
+  text-align: center; box-shadow: 0 10px 20px rgba(0,0,0,0.03);
+}
+.product-card img { width: 100px; height: 100px; object-fit: contain; }
+
+.add-btn {
+  background: var(--orange); color: white; border: none;
+  width: 30px; height: 30px; border-radius: 8px; cursor: pointer;
+}
+
+/* Panel Derecho */
+.cart-panel { background: white; padding: 25px; display: flex; flex-direction: column; }
+.cart-row { display: flex; gap: 10px; margin-bottom: 15px; align-items: center; }
+.cart-row img { width: 50px; height: 50px; border-radius: 10px; }
+.btn-checkout { background: var(--orange); color: white; border: none; padding: 15px; border-radius: 15px; width: 100%; font-weight: bold; margin-top: 20px; }
